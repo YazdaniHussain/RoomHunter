@@ -28,7 +28,7 @@ A top-down horror chase game in Unity. Every level is a new 4×4 maze of rooms, 
 | ▶️ **Play in your browser** | **https://yazdanihussain.github.io/RoomHunter/** |
 | 💻 **Source** | https://github.com/YazdaniHussain/RoomHunter |
 
-**How to try it:** open the link on a laptop, wait for the loading bar (the first load downloads the whole game, about 20 MB), click **PLAY**, and move with **WASD** or the **arrow keys**. On a phone, an on-screen joystick appears in the bottom-left corner.
+**How to try it:** open the link on a laptop, wait for the loading bar (the first load downloads the whole game, about 20 MB), click **PLAY**, and move with **WASD** or the **arrow keys**. On a phone, an on-screen joystick appears in the bottom-left corner. On a laptop, the button at the bottom-right of the game frame switches to fullscreen.
 
 There is nothing to install and no account to make.
 
@@ -60,7 +60,7 @@ Because the layout changes every level and the hunter re-plans as you move, you 
 |:-:|:-:|:-:|
 | <img src="docs/screenshots/m1-title-phone.png" width="200"><br>Title on a phone | <img src="docs/screenshots/m2-joystick-phone.png" width="200"><br>On-screen joystick | <img src="docs/screenshots/m3-safe-room-phone.png" width="200"><br>Heading for the safe room |
 
-All screenshots are from the real WebGL build, played in a desktop browser (1440×900) and an emulated phone (390×844). Each level is random, so your layout will look different.
+All screenshots are from the real WebGL build, played in a desktop browser (Unity's 960×600 game frame) and an emulated phone (390×844). Each level is random, so your layout will look different.
 
 ---
 
@@ -279,6 +279,7 @@ git clone https://github.com/YazdaniHussain/RoomHunter.git
 - **Fixed 4×4 grid.** The grid size is a setting, but the game has only been tuned and tested at 4×4.
 - **Catching is room-based.** The hunter catches you as soon as its centre enters your room, even if it is still far across the room.
 - **Trap spikes use Unity's global random**, not the level seed, so a fixed seed repeats the maze but not the exact spike positions.
+- **Small game frame on desktop.** The page uses Unity's default web template, so the game sits in a 960×600 frame unless you go fullscreen.
 - **The first load is heavy** because the character models and textures are high resolution.
 - Some Unity template files (`Assets/TutorialInfo`, `Readme.asset`) are still in the project. They are editor-only and don't affect the game.
 
